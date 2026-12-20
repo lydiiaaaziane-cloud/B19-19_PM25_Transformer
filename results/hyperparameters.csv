@@ -1,0 +1,4 @@
+protocol,model,input_dim,d_model,nhead,num_layers,dropout,learning_rate,weight_decay,batch_size,max_epochs,patience,optimizer,loss,selection_metric,hidden_dim_1,hidden_dim_2,dropout_1,dropout_2
+Temporal Transformer,PM25Transformer,13,32.0,4.0,2.0,0.1,0.001,0.0001,32,50,7,AdamW,MSE,Validation RMSE,,,,
+Spatial Transformer,PM25Transformer,11,32.0,4.0,2.0,0.1,0.001,0.0001,32,50,7,AdamW,MSE,Validation RMSE,,,,
+Random K-Fold MLP,RandomTabularMLP,11,,,,,0.001,0.0001,256,50,7,AdamW,MSE,Validation RMSE,64.0,32.0,0.2,0.1

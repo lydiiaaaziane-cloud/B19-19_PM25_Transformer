@@ -1,0 +1,5 @@
+protocol,experiment,model,folds,RMSE_mean,RMSE_std,MAE_mean,MAE_std,R2_mean,R2_std,training_time_total,training_time_mean,parameters
+Random K-Fold MLP,Official,RandomTabularMLP,5,9.8077,2.1462,4.55,0.1231,0.0797,0.0365,240.2704,48.0541,
+Spatial Transformer,Official,PM25Transformer,5,8.5442,3.5636,4.2326,0.2847,0.109,0.095,266.6887,53.3377,
+Temporal Transformer,Official,PM25Transformer,5,9.0206,6.6367,4.4069,1.0457,0.0182,0.0336,75.2072,15.0414,25953.0
+Temporal Transformer,Without coordinates,PM25Transformer,5,9.0782,6.5949,4.4855,1.0008,-0.0028,0.0095,60.8319,12.1664,25889.0

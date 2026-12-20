@@ -1,0 +1,4 @@
+protocol,RMSE_mean,RMSE_std,MAE_mean,MAE_std,R2_mean,R2_std,MAPE_mean
+Temporal Transformer,9.0206,6.6367,4.4069,1.0457,0.0182,0.0336,66.2756
+Spatial Transformer,8.5442,3.5636,4.2326,0.2847,0.109,0.095,59.6768
+Random K-Fold MLP,9.8077,2.1462,4.55,0.1231,0.0797,0.0365,118.2134

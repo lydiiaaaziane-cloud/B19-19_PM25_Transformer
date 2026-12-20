@@ -1,0 +1,4 @@
+protocol,mean_rank,rank_std,first_place_count,first_place_percentage,bootstrap_iterations
+Random K-Fold MLP,2.4219,0.6546321442798478,923,9.229999999999999,10000
+Spatial Transformer,1.6887,0.7290030552373932,4698,46.98,10000
+Temporal Transformer,1.8894,0.8677804701042933,4379,43.79,10000

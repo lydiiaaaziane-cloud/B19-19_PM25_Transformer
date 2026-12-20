@@ -1,0 +1,2 @@
+protocol,fold,n_train,n_validation,best_epoch,RMSE,MAE,R2,MAPE_percent
+temporal,0,487,348,8,5.560320995313386,3.9691405296325684,-0.0009387731552124023,79.519585

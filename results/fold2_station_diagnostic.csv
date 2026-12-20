@@ -1,0 +1,3 @@
+analysis,observations,RMSE,MAE,station_27_contribution_pct
+Official Fold 2,328,20.45397168797806,6.237328827074952,89.03685347131443
+Diagnostic without station 27,312,6.943922813098388,5.024786764944144,
